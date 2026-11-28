@@ -1,0 +1,5 @@
+- [Home](Home)
+- [Getting Started](Getting-Started)
+- [Creatures](Creatures)
+- [Gear](Gear)
+- [Modpack Guide](Modpack-Guide)

@@ -1,0 +1,40 @@
+# Getting started
+
+## 1. Find an ancient well
+
+Wells generate in overworld biomes, on solid ground: a small mossy stone enclosure with four lanterns and a blue flame
+in the middle. By default there is about one well every 80 chunks. The well cannot be broken and has no crafting recipe.
+
+Right-click it to travel to the **base camp**.
+
+## 2. The base camp
+
+![The base camp](images/camp.png)
+
+Four dwarves live here: Durgan the blacksmith, Fennik the alchemist, Orrin the cartographer and Tobbin the merchant.
+Right-click them to hear what they have to say. Their trades come in a later version.
+
+At the camp's well:
+
+| Action | Where you go |
+|---|---|
+| Right-click | Down into a new stratum |
+| Sneak + right-click | Back to the overworld, next to the well you came from |
+
+## 3. Descend
+
+![A stratum](images/stratum.png)
+
+Each descent builds new rooms: the entrance, combat rooms, a sanctuary, an elite room and the **Stump Heart** where the
+guardian sleeps. You are given a bow if you have none, and your arrows are topped up to 32.
+
+- The **map** in the top right corner shows the rooms. Visited rooms take a colour, cleared rooms turn leaf green.
+- **Food matters**: there is little healing down there. The sanctuary has golden apples and bread.
+- The **elite room** holds an Ancient Mossling and a chest with one of the Roots weapons.
+- **Secret rooms** hide behind curtains of brittle roots.
+- Blocks cannot be mined or blown up in Abysse, except brittle roots.
+
+## 4. Come back up
+
+The well of the stratum is **sealed while any creature of the descent is alive**. Clear every room, then right-click a
+well of the stratum to return to the camp.
