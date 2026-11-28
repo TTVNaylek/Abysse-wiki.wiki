@@ -38,3 +38,11 @@ guardian sleeps. You are given a bow if you have none, and your arrows are toppe
 
 The well of the stratum is **sealed while any creature of the descent is alive**. Clear every room, then right-click a
 well of the stratum to return to the camp.
+
+## Arrange your HUD
+
+Press **F7** in game (rebindable) to open the HUD editor.
+
+- Click an element to select it, drag it or use the arrow keys.
+- In the side panel: change its style (health, hunger and map have several), resize, hide or reset it.
+- **Save** keeps your layout in `config/proscenium/hud/abysse.json`.
