@@ -29,10 +29,11 @@ Each descent builds new rooms: the entrance, combat rooms, a sanctuary, an elite
 guardian sleeps. You are given a bow if you have none, and your arrows are topped up to 32.
 
 - The **map** in the top right corner shows the rooms. Visited rooms take a colour, cleared rooms turn leaf green.
-- **Food matters**: there is little healing down there. The sanctuary has golden apples and bread.
+- **Food matters**: there is little healing down there. The sanctuary has golden apples, bread and, **from the next version**, the **Sap Spring**: right-click it to refill your health and part of your food, once per descent.
 - The **elite room** holds an Ancient Mossling and a chest with one of the Roots weapons.
 - **Secret rooms** hide behind curtains of brittle roots.
 - Blocks cannot be mined or blown up in Abysse, except brittle roots.
+- **Run summary** (next version): back at the camp, or after respawning, a screen lists your time, cleared rooms, kills, damage and the loot you brought back or lost.
 
 **Dying is costly**: you only keep [forged gear](The-Forge) and the guardian's relic. The camp warns you before your
 first descent.
