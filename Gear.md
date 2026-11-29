@@ -2,7 +2,7 @@
 
 ## Weapons
 
-Both are found in the chest of the elite room. Hold the left mouse button to charge their special strike; a short click
+Both are found in the chest of the elite room, or made by [the forge](The-Forge). Hold the left mouse button to charge their special strike; a short click
 is a normal hit. A charged strike uses 2 durability and has a cooldown.
 
 | Weapon | Style | Normal hits | Charged strike |
@@ -12,8 +12,8 @@ is a normal hit. A charged strike uses 2 durability and has a cooldown.
 
 ## Root outfit
 
-Root Hood, Root Tunic, Root Leggings and Bramble Boots, repaired with Glowing Sap. They cannot be obtained in survival
-yet (creative tab or commands).
+Root Hood, Root Tunic, Root Leggings and Bramble Boots: 13 armour points together. Durgan makes them at
+[the forge](The-Forge).
 
 ## Relic
 
@@ -22,4 +22,4 @@ do not stack.
 
 ## Materials
 
-Glowing Sap, Mossy Scale, Sharp Thorn and Wisp Shard will be used by the camp in a later version.
+Glowing Sap, Mossy Scale, Sharp Thorn and Wisp Shard are dropped by the creatures and used at [the forge](The-Forge).

@@ -33,6 +33,7 @@ With FancyMenu, the Abysse Interface pack can still be enabled by hand in **Opti
 |---|---|
 | Biomes with wells | `data/abysse/neoforge/biome_modifier/add_puits.json` |
 | Monster drops | `data/abysse/loot_table/entities/*.json` |
+| Forge costs and new forge items (type `abysse:forge`) | `data/abysse/recipe/forge/*.json` |
 
 The well block is `abysse:puits_ancien`: a pack can give it through a recipe or a quest reward, with `wellRarity = 0`.
 

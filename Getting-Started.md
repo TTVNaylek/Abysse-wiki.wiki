@@ -12,7 +12,7 @@ Right-click it to travel to the **base camp**.
 ![The base camp](images/camp.png)
 
 Four dwarves live here: Durgan the blacksmith, Fennik the alchemist, Orrin the cartographer and Tobbin the merchant.
-Right-click them to hear what they have to say. Their trades come in a later version.
+Durgan runs [the forge](The-Forge). Right-click the others to hear what they have to say; their trades come in a later version.
 
 At the camp's well:
 
@@ -33,6 +33,9 @@ guardian sleeps. You are given a bow if you have none, and your arrows are toppe
 - The **elite room** holds an Ancient Mossling and a chest with one of the Roots weapons.
 - **Secret rooms** hide behind curtains of brittle roots.
 - Blocks cannot be mined or blown up in Abysse, except brittle roots.
+
+**Dying is costly**: you only keep [forged gear](The-Forge) and the guardian's relic. The camp warns you before your
+first descent.
 
 ## 4. Come back up
 
