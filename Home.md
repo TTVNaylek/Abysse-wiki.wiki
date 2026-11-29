@@ -24,11 +24,6 @@ clear the rooms, beat the guardian, come back up.
 Put Abysse and GeckoLib in your `mods` folder, on the server and on every client. The title screen library
 ([Proscenium](https://github.com/TTVNaylek/Proscenium)) is already inside the jar.
 
-## Coming in the next version
-
-Not in the released jar yet: the base camp rebuilt as a group of islands in a great cavern, with sculpted structures, the
-Sap Spring, a run summary, companion health bars and glowing weapon auras.
-
 ## Current state
 
 Abysse is in development. The first of the five planned strata, **the Roots**, is playable from the first room to the

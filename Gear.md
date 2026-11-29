@@ -10,6 +10,11 @@ is a normal hit. A charged strike uses 2 durability and has a cooldown.
 | **Root Thorn** | Fast two-handed blade | Three-hit combo, the third one is a finisher with bonus damage | A lunge forward |
 | **Root Maul** | Slow and heavy | Hits an area, stuns on the second hit | Smashes the ground around you |
 
+![A finisher](images/combat.png)
+
+Neither weapon can be spammed: each needs a moment to recover, much shorter for the Thorn. The badge next to the crosshair
+counts your chain and calls the finisher.
+
 ## Root outfit
 
 Root Hood, Root Tunic, Root Leggings and Bramble Boots: 13 armour points together. Durgan makes them at
