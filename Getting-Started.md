@@ -60,6 +60,17 @@ leave at once.
 
 ![The group descent countdown](images/group.png)
 
+**A longer way down.** A descent has 9 rooms between the arrival and the guardian, with one sanctuary for every 10 rooms. Groups get longer descents (one more
+room for every two extra players) and wider rooms.
+
+**Joining.** A countdown starts when someone uses the well while others are in camp. Standing by the well, you are
+ready; from anywhere else in camp, press **G** (rebindable) to join, or again to stay. Everyone ready leaves together,
+sooner if the whole camp is ready.
+
+**Reviving.** In the strata, while another player still stands, a fatal blow puts you down instead. An ally crouching
+next to you for 5 seconds gets you back up with 3 hearts. Without help you die after 30 seconds. This happens once per
+player and per descent; alone, there is no second chance. Pack makers can [tune it](Modpack-Guide).
+
 **Rewards.** Each living player of the descent gets their own copy of what a creature drops, and only they can pick it
 up. Barrels hold one share per player who left together: split them between you.
 
@@ -98,6 +109,7 @@ A secret room you discover appears in purple on the map.
 
 Press **F7** in game (rebindable) to open the HUD editor.
 
+- Every element starts in the **roots** style.
 - Click an element to select it, drag it or use the arrow keys.
 - In the side panel: change its style (health, hunger and map have several), resize, hide or reset it.
 - **Save** keeps your layout in `config/proscenium/hud/abysse.json`.

@@ -18,6 +18,15 @@ Also editable in game with **Mods > Abysse > Config**. On a server, edit the ser
 | `difficulty.outsideArmorMax` | 8 | 0 to 30 | Most outside armor points that count |
 | `difficulty.outsideProtectionMax` | 0.16 | 0 to 0.8 | Most damage protection enchantments stop |
 | `difficulty.outsideHitMax` | 5.0 | 1 to 1000 | Most damage of a hit without an Abysse weapon |
+| `descent.rooms` | 9 | 3 to 28 | Rooms between arrival and guardian, alone |
+| `descent.extraRoomsPerPlayer` | 0.5 | 0 to 4 | Rooms added per extra player |
+| `descent.roomSizePerPlayer` | 0.05 | 0 to 0.3 | Room widening per extra player, 30% at most |
+| `descent.roomsPerSanctuary` | 10 | 4 to 28 | One sanctuary per this many rooms, rounded up |
+| `revive.enabled` | true | true, false | A fatal blow downs a player while an ally stands |
+| `revive.seconds` | 30 | 5 to 600 | Time a downed player waits for help |
+| `revive.holdSeconds` | 5 | 1 to 60 | Time an ally must crouch next to them |
+| `revive.health` | 6.0 | 1 to 100 | Health after being revived, in half hearts |
+| `revive.perDescent` | 1 | 0 to 100 | Times each player can be downed in one descent |
 | `difficulty.abysseGearBonus` | true | true, false | Bonus of Abysse weapons and outfit in the strata |
 
 Damage multipliers add to the vanilla difficulty scaling.
