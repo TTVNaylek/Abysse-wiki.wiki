@@ -22,6 +22,8 @@ Root Hood, Root Tunic, Root Leggings and Bramble Boots: 13 armour points togethe
 
 ## Relic
 
+This relic is kept between descents. The ones chosen during a descent are on the [Relics](Relics) page.
+
 **Heart of the Tangle**: while it is in your inventory, each Abysse creature you defeat restores 1 heart. Several copies
 do not stack.
 

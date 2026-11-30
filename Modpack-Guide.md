@@ -12,6 +12,13 @@ Also editable in game with **Mods > Abysse > Config**. On a server, edit the ser
 | `difficulty.roomMonsters` | 1.0 | 0.25 to 3 | Number of monsters in combat rooms. New descents only |
 | `difficulty.bossHealth` | 1.0 | 0.1 to 10 | Health multiplier of guardians |
 | `difficulty.bossDamage` | 1.0 | 0.1 to 10 | Damage multiplier of guardians |
+| `difficulty.playerScaling` | true | true, false | Monsters scale with the number of players |
+| `difficulty.capOutsideGear` | true | true, false | Weakens equipment from outside in the strata |
+| `difficulty.outsideArmorFactor` | 0.5 | 0 to 1 | Share of outside armor points that count |
+| `difficulty.outsideArmorMax` | 8 | 0 to 30 | Most outside armor points that count |
+| `difficulty.outsideProtectionMax` | 0.16 | 0 to 0.8 | Most damage protection enchantments stop |
+| `difficulty.outsideHitMax` | 5.0 | 1 to 1000 | Most damage of a hit without an Abysse weapon |
+| `difficulty.abysseGearBonus` | true | true, false | Bonus of Abysse weapons and outfit in the strata |
 
 Damage multipliers add to the vanilla difficulty scaling.
 

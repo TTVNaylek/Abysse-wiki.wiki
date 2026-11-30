@@ -2,5 +2,6 @@
 - [Getting Started](Getting-Started)
 - [Creatures](Creatures)
 - [Gear](Gear)
+- [Relics](Relics)
 - [The Forge](The-Forge)
 - [Modpack Guide](Modpack-Guide)

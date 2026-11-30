@@ -9,7 +9,8 @@ clear the rooms, beat the guardian, come back up.
 |---|---|
 | [Getting started](Getting-Started) | Finding a well, the camp, your first descent |
 | [Creatures](Creatures) | Monsters, the guardian, drops |
-| [Gear](Gear) | Weapons, armor, relic |
+| [Gear](Gear) | Weapons, armor, guardian's relic |
+| [Relics](Relics) | The relics of a descent, families and bonuses |
 | [The forge](The-Forge) | Costs, forged gear, repair, death |
 | [Modpack guide](Modpack-Guide) | Settings, datapacks, compatibility, license |
 
