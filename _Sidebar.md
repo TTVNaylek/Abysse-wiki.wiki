@@ -4,4 +4,5 @@
 - [Gear](Gear)
 - [Relics](Relics)
 - [The Forge](The-Forge)
+- [The Merchant](The-Merchant)
 - [Modpack Guide](Modpack-Guide)

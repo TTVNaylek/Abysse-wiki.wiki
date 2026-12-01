@@ -29,3 +29,5 @@ Put Abysse and GeckoLib in your `mods` folder, on the server and on every client
 
 Abysse is in development. The first of the five planned strata, **the Roots**, is playable from the first room to the
 guardian.
+
+- [Tobbin the merchant](The-Merchant)

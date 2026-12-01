@@ -67,3 +67,9 @@ Tested with Abysse 0.7.1 on NeoForge 21.1.267, in a development client:
 ## License
 
 Modpacks and videos are allowed without asking, see [LICENSE](https://github.com/TTVNaylek/Abysse-wiki/blob/main/LICENSE.md).
+
+## Merchant and sharing (0.12.0)
+- `merchant`: `regularAt`, `partnerAt`, `arrivalRooms`, `arrivalOffers`. Offers are recipes of type `abysse:troc`.
+- `shareDrops` (default `false`): in Abysse dimensions only, players cannot take what another player dropped, lost on
+  death or stored in a container. The item tag `abysse:interdits_en_abysse` lists items that cannot be used there.
+- `beginnerDamageReduction` (default `0.15`): damage ignored in the strata without any Abysse weapon or armor.
