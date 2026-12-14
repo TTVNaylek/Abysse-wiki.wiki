@@ -34,7 +34,8 @@ guardian sleeps. You are given a bow if you have none, and your arrows are toppe
 - The **map** in the top right corner shows the rooms. Visited rooms take a colour, cleared rooms turn leaf green.
 - **Food matters**: there is little healing down there. The sanctuary of a stratum has golden apples, bread and the **Sap Spring**: right-click it to refill your health and part of your food, once per descent.
 - Each cleared combat or elite room offers you a [relic](Relics).
-- The **elite room** holds an Ancient Mossling and a chest with one of the Roots weapons.
+- The **elite room** holds an Ancient Mossling and a personal chest: every player takes their own share, once. The
+  first one holds a Roots weapon, the next ones materials, healing and bread, sometimes a piece of the outfit.
 - **Secret rooms** hide behind curtains of brittle roots.
 - Blocks cannot be mined or blown up in Abysse, except brittle roots.
 - **Run summary**: back at the camp, or after respawning, a screen lists your time, cleared rooms, kills, damage, the loot you brought back or lost, and the relics you carried.
@@ -84,6 +85,7 @@ Monsters are set when a descent starts:
 |---|---|
 | Players leaving together (up to 8) | More health, a little more damage, more creatures in combat rooms; tougher guardian |
 | The stratum | More health and damage the deeper you go |
+| Abysse gear taken along | A little more health and damage, up to +30% and +20% with a weapon and the full outfit |
 
 **The abyss interferes with surface equipment.** The camp warns you before your first descent with it. In the strata:
 

@@ -20,6 +20,11 @@ counts your chain and calls the finisher.
 Root Hood, Root Tunic, Root Leggings and Bramble Boots: 13 armour points together. Durgan makes them at
 [the forge](The-Forge).
 
+## Forge outfit
+
+Forge Helm, Forge Breastplate, Forge Apron and Forge Boots: 16 armour points together, and a quarter more protection in
+the strata than the Root outfit. Durgan makes them from what the Dead Forge drops.
+
 ## Relic
 
 This relic is kept between descents. The ones chosen during a descent are on the [Relics](Relics) page.

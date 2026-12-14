@@ -13,6 +13,9 @@ Also editable in game with **Mods > Abysse > Config**. On a server, edit the ser
 | `difficulty.bossHealth` | 1.0 | 0.1 to 10 | Health multiplier of guardians |
 | `difficulty.bossDamage` | 1.0 | 0.1 to 10 | Damage multiplier of guardians |
 | `difficulty.playerScaling` | true | true, false | Monsters scale with the number of players |
+| `lore.voices` | true | true, false | Show the messages signed ??? |
+| `lore.voiceChance` | 0.07 | 0 to 1 | Chance per cleared room, once per descent at most |
+| `difficulty.gearScaling` | true | true, false | Monsters are a little stronger when players leave with Abysse gear |
 | `difficulty.capOutsideGear` | true | true, false | Weakens equipment from outside in the strata |
 | `difficulty.outsideArmorFactor` | 0.5 | 0 to 1 | Share of outside armor points that count |
 | `difficulty.outsideArmorMax` | 8 | 0 to 30 | Most outside armor points that count |

@@ -15,6 +15,16 @@ Right-click **Durgan** at the base camp to open the forge.
 | Root Thorn | 8 | | 12 | |
 | Root Maul | 8 | 4 | | 12 |
 
+Gear of the Dead Forge:
+
+| Item | Slag | Oxidized Copper | Rusted Link | Live Ember | Pure Cast |
+|---|---|---|---|---|---|
+| Forge Helm | 8 | 3 | | 2 | |
+| Forge Breastplate | 14 | 5 | | | 1 |
+| Forge Apron | 11 | 4 | 4 | | |
+| Forge Boots | 7 | 2 | 3 | | |
+| Chain Whip | | | 12 | 6 | 1 |
+
 ## Forged gear
 
 What leaves the forge is **forged**:

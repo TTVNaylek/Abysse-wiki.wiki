@@ -19,3 +19,21 @@ limits.
 
 ## The lost satchel
 A secret room may give you Tobbin's lost satchel. Bring it back to open a golden carrot offer for good.
+
+# Fennik the alchemist
+
+Click Fennik for descent potions. Fennik keeps a separate esteem, with the same ranks as Tobbin, and separate stock after each
+descent. The limits reset when you come back with at least 3 cleared rooms.
+
+| Potion | Effect | Cost | Rank | Per return |
+|---|---|---|---|---|
+| Sap vial | Instant Health II | 5 sap | Customer | 3 |
+| Firefly brew | Night vision 8 min, speed 3 min | 3 shards, 2 sap | Customer | 2 |
+| Liquid bark | Resistance 3 min | 6 scales, 3 sap | Regular | 2 |
+| Thorn juice | Strength 3 min | 6 thorns, 3 sap | Regular | 2 |
+| Deep sap | Regeneration II 30 s, Absorption II 3 min | 8 sap, 4 scales, 4 shards | Partner | 1 |
+| Cold ash | Fire Resistance 3 min | 6 slag, 1 oxidized copper | Customer | 2 |
+| Ember blood | Strength II 30 s | 4 live embers, 1 oxidized copper | Regular | 2 |
+| Fire flask | Thrown: the burst hurts creatures within 4 blocks and sets ablaze what can burn; players are spared | 3 live embers, 3 slag, 1 oxidized copper | Regular | 2 |
+
+The creatures of the Dead Forge do not fear fire: the Fire flask only hurts them with its burst.
