@@ -38,6 +38,8 @@ gives every player present the [Heart of the Tangle](Gear#relic), plus Glowing S
 The second stratum, reached after the guardian of the Roots. Its creatures are fire immune and their attacks are
 announced by warm-white marks on the ground.
 
+![A Dead Forge room](images/forge-room.png)
+
 | Creature | Health | Behaviour | Drops |
 |---|---|---|---|
 | **Slag Brute** | 40 | A burnt dwarf smith in cast iron: slow, marked mace slam | Slag, Live Ember |
