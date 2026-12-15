@@ -15,13 +15,15 @@ The camp is a group of islands in a great cavern, linked by bridges: the campfir
 bags, the tent and the sanctuary around them. Falling off an island brings you back to the fire.
 
 Four dwarves live here: Durgan the blacksmith, Fennik the alchemist, Orrin the cartographer and Tobbin the merchant.
-Durgan runs [the forge](The-Forge). Right-click the others to hear what they have to say; their trades come in a later version.
+Durgan runs [the forge](The-Forge), Tobbin and Fennik [trade and brew](The-Merchant), and Orrin the cartographer gives the
+main quests: right-click him to see the current one. Before your first descent, choose a [path](Paths) at the Board of
+Paths.
 
 At the camp's well:
 
 | Action | Where you go |
 |---|---|
-| Right-click | Down into a new stratum (see [group descent](#playing-together)) |
+| Right-click | Down into a new stratum, or the well screen when others are in camp (see [playing together](#playing-together)) |
 | Sneak + right-click | Back to the overworld, next to the well you came from |
 
 ## 3. Descend
@@ -48,6 +50,9 @@ first descent.
 The well of the stratum is **sealed while any creature of the descent is alive**. Clear every room, then right-click a
 well of the stratum to return to the camp.
 
+**Going deeper.** Once the guardian of the Roots is beaten, the well of the stratum leads on to the **Dead Forge**,
+stratum 2, and you keep your relics; sneak + right-click to go back to the camp instead.
+
 ![The run summary](images/summary.png)
 
 ## Playing together
@@ -55,9 +60,14 @@ well of the stratum to return to the camp.
 Your companions' health shows in the bottom left corner. With more than four of them, only the nearest one is listed,
 followed by the number of the others.
 
-**Group descent.** When other players are in the camp, right-clicking the well starts a 5 second countdown. Everyone
-within 8 blocks of the well when it ends goes into the same descent; the others stay at the camp. Alone in the camp, you
-leave at once.
+**The well screen.** When other players are in the camp, right-clicking the well opens the well screen: go alone, create
+a team, or join an open team. The creator starts the descent; anyone can leave the team. Alone in the camp, you leave at
+once.
+
+![The well screen](images/team.png)
+
+**Group descent.** When the creator starts, a 5 second countdown begins. Everyone within 8 blocks of the well when it
+ends goes into the same descent; the others stay at the camp.
 
 ![The group descent countdown](images/group.png)
 

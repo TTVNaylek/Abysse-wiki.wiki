@@ -1,5 +1,6 @@
 - [Home](Home)
 - [Getting Started](Getting-Started)
+- [Paths](Paths)
 - [Creatures](Creatures)
 - [Gear](Gear)
 - [Relics](Relics)

@@ -36,4 +36,4 @@ descent. The limits reset when you come back with at least 3 cleared rooms.
 | Ember blood | Strength II 30 s | 4 live embers, 1 oxidized copper | Regular | 2 |
 | Fire flask | Thrown: the burst hurts creatures within 4 blocks and sets ablaze what can burn; players are spared | 3 live embers, 3 slag, 1 oxidized copper | Regular | 2 |
 
-The creatures of the Dead Forge do not fear fire: the Fire flask only hurts them with its burst.
+The creatures of the Dead Forge do not burn: fire heats them **white-hot** instead (see [Creatures](Creatures#white-hot)).
